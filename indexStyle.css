@@ -1,0 +1,208 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    font-family: "Alata", sans-serif;
+    line-height: 100%;
+}
+
+/* ---- ESTILIZAÇÃO MAIN ---- */
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+main nav {
+    background-color: #1F9B5F;
+    padding: 15px 30%;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+main nav:hover {
+    background-color: #1A7A4A;
+}
+
+main nav a {
+    color: white;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+/* ---- ESTILIZAÇÃO PRODUTOS ---- */
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* ---- ESTILIZAÇÃO CARDS ---- */
+
+.card {
+    background-color: #243B98;
+    color: white;
+    overflow: hidden;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.589);
+    display: flex;
+    flex-direction: column;
+}
+
+.imagemComBotoesEpop {
+    height: 250px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+.botoesEpop {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.pop {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 25px;
+}
+
+.pop img {
+    height: 25px;
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+}
+
+.botoes button{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+    background-color: red;
+}
+.botoes a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+    background-color: #243B98;
+}
+
+.botoes img {
+    width: 30px;
+    height: 30px;
+}
+
+.descProd {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.descProd h2 {
+    font-size: 25px;
+    font-weight: bold;
+    color: #8CBF26; 
+    margin: 0;
+}
+
+.descProd p{
+    padding-left: 20px;
+}
+
+.preco{
+    align-self: flex-end;
+}
+.preco p{
+    font-size: 25px;
+    font-weight: bold;
+    color: #8CBF26; 
+    margin: 0;
+}
+
+/* ---- ESTILIZAÇÃO PAGINACAO ---- */
+
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.pagination-container button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 2em;
+    color: #1F9B5F; 
+    padding: 0 5px;
+    transition: color 0.3s ease;
+}
+
+.pagination-container button:hover:not(:disabled) {
+    color: #1A7A4A;
+}
+
+.pagination-container button:disabled {
+    color: #555;
+    cursor: not-allowed;
+}
+
+.page-numbers {
+    display: flex;
+    gap: 10px;
+}
+
+.page-numbers span {
+    width: 35px; 
+    height: 35px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%; 
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    color: white;
+    background-color: #BDB7B6; 
+    transition: background-color 0.3s ease;
+}
+
+.page-numbers span:hover {
+    background-color: #777;
+}
+
+.page-numbers span.active {
+    background-color: #1F9B5F; 
+    cursor: default;
+}
+
+.page-numbers span.active:hover {
+    background-color: #1F9B5F;
+}

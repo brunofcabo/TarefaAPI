@@ -1,0 +1,76 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    font-family: "Alata", sans-serif;
+    line-height: 100%;
+}
+
+/* ---- ESTILIZAÇÃO MAIN ---- */
+
+main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    gap: 50px;
+}
+
+/* ---- ESTILIZAÇÃO FORMULARIO ---- */
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    background-color: #247BB1;
+    padding: 40px;
+    gap: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+form{
+    display: flex;
+    flex-direction: row; 
+    gap: 40px;
+}
+
+form > div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+main h2 {
+    color: black;
+    font-size: 40px;
+}
+
+main label {
+    color: black;
+    font-weight: 400;
+}
+
+form input, main textarea {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    padding-right: 200px;
+    padding-left: 10px;
+    border: none;
+    box-sizing: border-box;
+    resize: none;
+}
+
+main button {
+    background-color: #1F9B5F;
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+}
+
+main button:hover {
+    background-color: #1A7A4A;
+}

@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    font-family: "Alata", sans-serif;
+    line-height: 100%;
+}
+
+/* ---- ESTILIZAÇÃO HEADER ---- */
+
+header{
+    background-color: #415FCE;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 20px;
+    padding-left: 100px;
+    gap: 200px;
+}
+
+.tituloHeader a{
+    color: black;
+    font-size: 50px;
+}
+
+.linkAdmin{
+    background-color: #1F9B5F;
+    border-radius: 20px;
+}
+
+.linkAdmin img{
+    height: 30px;
+}
+
+.linkAdmin a{
+    color: white;
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;  
+    gap: 20px; 
+}
+
+/* ---- ESTILIZAÇÃO FOOTER ---- */
+
+.footerUm{
+    background-color: rgb(243, 242, 242);
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 80px;
+}
+
+.footerUm > div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footerUm > div p {
+    color: #274553;
+}
+.footerUm > div h3{
+    color: #4E8098;
+    font-weight: 500;
+}
+
+.footerUm > div figure{
+    display: flex;
+    flex-direction: row;
+}
+.footerDois{
+    background-color: #415FCE;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
